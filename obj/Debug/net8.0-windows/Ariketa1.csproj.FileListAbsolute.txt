@@ -1,0 +1,247 @@
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\Ariketa1.exe
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\Ariketa1.deps.json
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\Ariketa1.runtimeconfig.json
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\Ariketa1.dll
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\Ariketa1.pdb
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Data.Sqlite.dll
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Sqlite.dll
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\SQLitePCLRaw.batteries_v2.dll
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\SQLitePCLRaw.core.dll
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\SQLitePCLRaw.provider.e_sqlite3.dll
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\runtimes\alpine-x64\native\libe_sqlite3.so
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\runtimes\linux-arm\native\libe_sqlite3.so
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\runtimes\linux-arm64\native\libe_sqlite3.so
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\runtimes\linux-armel\native\libe_sqlite3.so
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\runtimes\linux-mips64\native\libe_sqlite3.so
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\runtimes\linux-musl-x64\native\libe_sqlite3.so
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\runtimes\linux-s390x\native\libe_sqlite3.so
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\runtimes\linux-x64\native\libe_sqlite3.so
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\runtimes\linux-x86\native\libe_sqlite3.so
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\runtimes\osx-arm64\native\libe_sqlite3.dylib
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libe_sqlite3.dylib
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\runtimes\win-arm\native\e_sqlite3.dll
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\runtimes\win-arm64\native\e_sqlite3.dll
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\runtimes\win-x64\native\e_sqlite3.dll
+D:\Jaime\DI\Ariketa1\Ariketa1\bin\Debug\net8.0-windows\runtimes\win-x86\native\e_sqlite3.dll
+D:\Jaime\DI\Ariketa1\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.csproj.AssemblyReference.cache
+D:\Jaime\DI\Ariketa1\Ariketa1\obj\Debug\net8.0-windows\Views\ReservedDialog.baml
+D:\Jaime\DI\Ariketa1\Ariketa1\obj\Debug\net8.0-windows\Views\SeatControl.baml
+D:\Jaime\DI\Ariketa1\Ariketa1\obj\Debug\net8.0-windows\App.baml
+D:\Jaime\DI\Ariketa1\Ariketa1\obj\Debug\net8.0-windows\Views\mainWindow.g.cs
+D:\Jaime\DI\Ariketa1\Ariketa1\obj\Debug\net8.0-windows\Views\ReservedDialog.g.cs
+D:\Jaime\DI\Ariketa1\Ariketa1\obj\Debug\net8.0-windows\Views\SeatControl.g.cs
+D:\Jaime\DI\Ariketa1\Ariketa1\obj\Debug\net8.0-windows\App.g.cs
+D:\Jaime\DI\Ariketa1\Ariketa1\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+D:\Jaime\DI\Ariketa1\Ariketa1\obj\Debug\net8.0-windows\Ariketa1_MarkupCompile.cache
+D:\Jaime\DI\Ariketa1\Ariketa1\obj\Debug\net8.0-windows\Ariketa1_MarkupCompile.lref
+D:\Jaime\DI\Ariketa1\Ariketa1\obj\Debug\net8.0-windows\Views\mainWindow.baml
+D:\Jaime\DI\Ariketa1\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.g.resources
+D:\Jaime\DI\Ariketa1\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.GeneratedMSBuildEditorConfig.editorconfig
+D:\Jaime\DI\Ariketa1\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.AssemblyInfoInputs.cache
+D:\Jaime\DI\Ariketa1\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.AssemblyInfo.cs
+D:\Jaime\DI\Ariketa1\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.csproj.CoreCompileInputs.cache
+D:\Jaime\DI\Ariketa1\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.sourcelink.json
+D:\Jaime\DI\Ariketa1\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.csproj.Up2Date
+D:\Jaime\DI\Ariketa1\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.dll
+D:\Jaime\DI\Ariketa1\Ariketa1\obj\Debug\net8.0-windows\refint\Ariketa1.dll
+D:\Jaime\DI\Ariketa1\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.pdb
+D:\Jaime\DI\Ariketa1\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.genruntimeconfig.cache
+D:\Jaime\DI\Ariketa1\Ariketa1\obj\Debug\net8.0-windows\ref\Ariketa1.dll
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\Ariketa1.exe
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\Ariketa1.deps.json
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\Ariketa1.runtimeconfig.json
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\Ariketa1.dll
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\Ariketa1.pdb
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Data.Sqlite.dll
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Sqlite.dll
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\SQLitePCLRaw.batteries_v2.dll
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\SQLitePCLRaw.core.dll
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\SQLitePCLRaw.provider.e_sqlite3.dll
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\runtimes\alpine-x64\native\libe_sqlite3.so
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\runtimes\linux-arm\native\libe_sqlite3.so
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\runtimes\linux-arm64\native\libe_sqlite3.so
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\runtimes\linux-armel\native\libe_sqlite3.so
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\runtimes\linux-mips64\native\libe_sqlite3.so
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\runtimes\linux-musl-x64\native\libe_sqlite3.so
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\runtimes\linux-s390x\native\libe_sqlite3.so
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\runtimes\linux-x64\native\libe_sqlite3.so
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\runtimes\linux-x86\native\libe_sqlite3.so
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\runtimes\osx-arm64\native\libe_sqlite3.dylib
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libe_sqlite3.dylib
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\runtimes\win-arm\native\e_sqlite3.dll
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\runtimes\win-arm64\native\e_sqlite3.dll
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\runtimes\win-x64\native\e_sqlite3.dll
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\bin\Debug\net8.0-windows\runtimes\win-x86\native\e_sqlite3.dll
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.csproj.AssemblyReference.cache
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\obj\Debug\net8.0-windows\Views\ReservedDialog.baml
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\obj\Debug\net8.0-windows\Views\SeatControl.baml
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\obj\Debug\net8.0-windows\App.baml
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\obj\Debug\net8.0-windows\Views\mainWindow.g.cs
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\obj\Debug\net8.0-windows\Views\ReservedDialog.g.cs
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\obj\Debug\net8.0-windows\Views\SeatControl.g.cs
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\obj\Debug\net8.0-windows\App.g.cs
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\obj\Debug\net8.0-windows\Ariketa1_MarkupCompile.cache
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\obj\Debug\net8.0-windows\Ariketa1_MarkupCompile.lref
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\obj\Debug\net8.0-windows\Views\mainWindow.baml
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.g.resources
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.GeneratedMSBuildEditorConfig.editorconfig
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.AssemblyInfoInputs.cache
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.AssemblyInfo.cs
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.csproj.CoreCompileInputs.cache
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.csproj.Up2Date
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.dll
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\obj\Debug\net8.0-windows\refint\Ariketa1.dll
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.pdb
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.genruntimeconfig.cache
+D:\Jaime\DI\GarraioPublikoa-main\GarraioPublikoa-main\Ariketa1\obj\Debug\net8.0-windows\ref\Ariketa1.dll
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Ariketa1.exe
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Ariketa1.deps.json
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Ariketa1.runtimeconfig.json
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Ariketa1.dll
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Ariketa1.pdb
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Data.Sqlite.dll
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\SQLitePCLRaw.batteries_v2.dll
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\SQLitePCLRaw.core.dll
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\runtimes\alpine-x64\native\libe_sqlite3.so
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.csproj.AssemblyReference.cache
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Views\ReservedDialog.baml
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Views\SeatControl.baml
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\App.baml
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Views\mainWindow.g.cs
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Views\ReservedDialog.g.cs
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Views\SeatControl.g.cs
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Ariketa1_MarkupCompile.cache
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Ariketa1_MarkupCompile.lref
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Views\mainWindow.baml
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.g.resources
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.AssemblyInfoInputs.cache
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.AssemblyInfo.cs
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.csproj.CoreCompileInputs.cache
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.sourcelink.json
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.csproj.Up2Date
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.dll
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\refint\Ariketa1.dll
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.pdb
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.genruntimeconfig.cache
+C:\Users\danel\Desktop\Clase\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\ref\Ariketa1.dll
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Ariketa1.exe
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Ariketa1.deps.json
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Ariketa1.runtimeconfig.json
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Ariketa1.dll
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Ariketa1.pdb
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Data.Sqlite.dll
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\SQLitePCLRaw.batteries_v2.dll
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\SQLitePCLRaw.core.dll
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\runtimes\alpine-x64\native\libe_sqlite3.so
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\bin\Debug\net8.0-windows\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.csproj.AssemblyReference.cache
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Views\ReservedDialog.baml
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Views\SeatControl.baml
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\App.baml
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Views\mainWindow.g.cs
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Views\ReservedDialog.g.cs
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Views\SeatControl.g.cs
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Ariketa1_MarkupCompile.cache
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Ariketa1_MarkupCompile.lref
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Views\mainWindow.baml
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.g.resources
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.AssemblyInfoInputs.cache
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.AssemblyInfo.cs
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.csproj.CoreCompileInputs.cache
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.sourcelink.json
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.csproj.Up2Date
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.dll
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\refint\Ariketa1.dll
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.pdb
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\Ariketa1.genruntimeconfig.cache
+C:\Users\ik012982i18\Desktop\Garraio publikoa\Garraio-DI\Ariketa1\obj\Debug\net8.0-windows\ref\Ariketa1.dll
